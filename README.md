@@ -1,6 +1,6 @@
-# AI Engineer 90
+# ai-py
 
-A 90-day AI engineering practice log.
+An AI engineering practice log with Python projects.
 
 ## Daily log
 
